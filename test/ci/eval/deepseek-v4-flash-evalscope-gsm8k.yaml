@@ -9,6 +9,7 @@ runner:
     - b200-4gpu
 env:
   CI: "true"
+  CUDA_LAUNCH_BLOCKING: "1"
 install:
   - bash test/ci_system/install_deps.sh
 server:
